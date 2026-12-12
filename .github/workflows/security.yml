@@ -5,8 +5,9 @@ permissions:
   contents: read
 jobs:
   security:
-    uses: abhi1693/actions/.github/workflows/security.yml@afba12afb85bf40be9328c92dc53b779f18d5c6d # v1.0.1
+    uses: abhi1693/actions/.github/workflows/security.yml@4f96f7f9f779f7d407e50c49e83bfd8a993487a5 # v1.2.0
     with:
+      enable-cache: true
       node-version: '22'
       python-version: '3.12'
       uv-version: '0.12.21'
